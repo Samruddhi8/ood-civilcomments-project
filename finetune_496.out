@@ -1,0 +1,6 @@
+INFO:    Ignoring invalid max threads value 4294967295 > max (100000).
+  File "/home/y0112070/code/finetune_civilcomments.py", line 26
+    text = self.subset[idx][0]  # Remove .item() - it's already str
+    ^
+IndentationError: expected an indented block after function definition on line 25
+Finetune Job completed

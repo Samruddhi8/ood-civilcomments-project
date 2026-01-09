@@ -1,0 +1,9 @@
+INFO:    Ignoring invalid max threads value 4294967295 > max (100000).
+Traceback (most recent call last):
+  File "/home/y0112070/code/finetune_civilcomments.py", line 11, in <module>
+    train_data = dataset.get_subset('id_train')
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/y0112070/AppT/myVenv/lib/python3.12/site-packages/wilds/datasets/wilds_dataset.py", line 70, in get_subset
+    raise ValueError(f"Split {split} not found in dataset's split_dict.")
+ValueError: Split id_train not found in dataset's split_dict.
+Finetune Job completed
