@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OOD Detection on CivilComments (Group 3 Project)
 
 ## Overview
@@ -31,3 +32,7 @@ Fine-tunes BERT on WILDS CivilComments for toxicity classification and evaluates
 | Mahalanobis| 0.5001 (0.4970-0.5031) | 0.9515 (0.9489-0.9539) |
 
 Analysis: Near-random due to subtle shifts; full data tightens CIs
+=======
+# ood-civilcomments-project
+OOD Detection on WILDS CivilComments
+>>>>>>> 86137437dbf05ab9d5d532dc0637df76ff4e8b9a
